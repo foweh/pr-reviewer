@@ -1,0 +1,23 @@
+# fly.toml — 部署到 Fly.io
+# 使用方式: fly launch --immediate
+
+app = "pr-reviewer"
+primary_region = "hkg"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+
+[env]
+  NODE_ENV = "production"
+
+# 部署后设置以下 secrets:
+# fly secrets set APP_ID=your_github_app_id
+# fly secrets set PRIVATE_KEY="$(cat your-private-key.pem)"
+# fly secrets set WEBHOOK_SECRET=your_webhook_secret

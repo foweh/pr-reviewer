@@ -1,5 +1,5 @@
 /**
- * PR Reviewer 🤖 — Probot GitHub App
+ * PR Reviewer -- Probot GitHub App
  *
  * 自动审查 Pull Request：
  *  - 检查 PR 标题是否符合 Conventional Commits
