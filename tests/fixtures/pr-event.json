@@ -1,0 +1,15 @@
+{
+  "action": "opened",
+  "number": 42,
+  "pull_request": {
+    "number": 42,
+    "title": "feat: add user login functionality",
+    "body": "This PR adds OAuth login support",
+    "user": { "login": "test-user" },
+    "head": { "sha": "abc123def456" }
+  },
+  "repository": {
+    "name": "test-repo",
+    "owner": { "login": "test-owner" }
+  }
+}
